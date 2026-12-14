@@ -1,0 +1,6 @@
+# WhatsApp session (Baileys): full access to the account, never commit it
+auth/
+node_modules/
+__pycache__/
+.venv/
+.env

@@ -1,0 +1,8 @@
+Method:  POST
+URL:     https://api.tokenomixai.com/v1/chat/completions
+Header:  Authorization = Bearer sk-tkx-…
+Body (JSON):
+{
+  "model": "MODEL_ID",
+  "messages": [{ "role": "user", "content": "{{ $json.text }}" }]
+}

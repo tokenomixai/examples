@@ -1,0 +1,12 @@
+{
+  "name": "tokenomixai-whatsapp-baileys",
+  "private": true,
+  "description": "WhatsApp chatbot through Baileys (WhatsApp Web) with the TokenomixAI API",
+  "scripts": { "start": "node wa-bot.mjs" },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "baileys": "^7.2.2",
+    "openai": "^7.74.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
